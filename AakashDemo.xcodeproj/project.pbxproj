@@ -1,0 +1,773 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B387B23A2E57BE7300D82B3E /* AakashDemo.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = B387B2382E57BE7300D82B3E /* AakashDemo.xcdatamodeld */; };
+		EE7785292E57B47800BC87A5 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77850F2E57B47800BC87A5 /* DatabaseManager.swift */; };
+		EE77852A2E57B47800BC87A5 /* HoldingsResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785132E57B47800BC87A5 /* HoldingsResponse.swift */; };
+		EE77852B2E57B47800BC87A5 /* PortfolioSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785142E57B47800BC87A5 /* PortfolioSummary.swift */; };
+		EE77852C2E57B47800BC87A5 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785162E57B47800BC87A5 /* NetworkManager.swift */; };
+		EE77852D2E57B47800BC87A5 /* HoldingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785182E57B47800BC87A5 /* HoldingsViewModel.swift */; };
+		EE77852E2E57B47800BC87A5 /* HoldingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77851A2E57B47800BC87A5 /* HoldingService.swift */; };
+		EE77852F2E57B47800BC87A5 /* HoldingCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77851C2E57B47800BC87A5 /* HoldingCell.swift */; };
+		EE7785302E57B47800BC87A5 /* PortfolioSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77851F2E57B47800BC87A5 /* PortfolioSummaryView.swift */; };
+		EE7785312E57B47800BC87A5 /* SummaryItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785202E57B47800BC87A5 /* SummaryItemView.swift */; };
+		EE7785322E57B47800BC87A5 /* HoldingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785222E57B47800BC87A5 /* HoldingsViewController.swift */; };
+		EE7785332E57B47800BC87A5 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785252E57B47800BC87A5 /* Constant.swift */; };
+		EE77854F2E57B8A600BC87A5 /* HoldingsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785472E57B8A600BC87A5 /* HoldingsViewModelTests.swift */; };
+		EE7785502E57B8A600BC87A5 /* HoldingServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785482E57B8A600BC87A5 /* HoldingServiceTests.swift */; };
+		EE7785512E57B8A600BC87A5 /* APIServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE7785492E57B8A600BC87A5 /* APIServiceTests.swift */; };
+		EE7785522E57B8A600BC87A5 /* MockAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77854A2E57B8A600BC87A5 /* MockAPIService.swift */; };
+		EE7785532E57B8A600BC87A5 /* MockHoldingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77854B2E57B8A600BC87A5 /* MockHoldingService.swift */; };
+		EE7785542E57B8A600BC87A5 /* PortfolioSummaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77854D2E57B8A600BC87A5 /* PortfolioSummaryTests.swift */; };
+		EE7785552E57B8A600BC87A5 /* DatabaseManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE77854E2E57B8A600BC87A5 /* DatabaseManagerTests.swift */; };
+		EEEBA3A22E57AB790012E87A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEEBA3A12E57AB790012E87A /* AppDelegate.swift */; };
+		EEEBA3A42E57AB790012E87A /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEEBA3A32E57AB790012E87A /* SceneDelegate.swift */; };
+		EEEBA3AE2E57AB7A0012E87A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EEEBA3AD2E57AB7A0012E87A /* Assets.xcassets */; };
+		EEEBA3B12E57AB7A0012E87A /* Base in Resources */ = {isa = PBXBuildFile; fileRef = EEEBA3B02E57AB7A0012E87A /* Base */; };
+		EEEBA3C62E57AB7A0012E87A /* AakashDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEEBA3C52E57AB7A0012E87A /* AakashDemoUITests.swift */; };
+		EEEBA3C82E57AB7A0012E87A /* AakashDemoUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEEBA3C72E57AB7A0012E87A /* AakashDemoUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EEEBA3B82E57AB7A0012E87A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EEEBA3962E57AB790012E87A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EEEBA39D2E57AB790012E87A;
+			remoteInfo = AakashDemo;
+		};
+		EEEBA3C22E57AB7A0012E87A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EEEBA3962E57AB790012E87A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EEEBA39D2E57AB790012E87A;
+			remoteInfo = AakashDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B387B2392E57BE7300D82B3E /* AakashDemo.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = AakashDemo.xcdatamodel; sourceTree = "<group>"; };
+		EE77850F2E57B47800BC87A5 /* DatabaseManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		EE7785132E57B47800BC87A5 /* HoldingsResponse.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingsResponse.swift; sourceTree = "<group>"; };
+		EE7785142E57B47800BC87A5 /* PortfolioSummary.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PortfolioSummary.swift; sourceTree = "<group>"; };
+		EE7785162E57B47800BC87A5 /* NetworkManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		EE7785182E57B47800BC87A5 /* HoldingsViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingsViewModel.swift; sourceTree = "<group>"; };
+		EE77851A2E57B47800BC87A5 /* HoldingService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingService.swift; sourceTree = "<group>"; };
+		EE77851C2E57B47800BC87A5 /* HoldingCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingCell.swift; sourceTree = "<group>"; };
+		EE77851F2E57B47800BC87A5 /* PortfolioSummaryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PortfolioSummaryView.swift; sourceTree = "<group>"; };
+		EE7785202E57B47800BC87A5 /* SummaryItemView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SummaryItemView.swift; sourceTree = "<group>"; };
+		EE7785222E57B47800BC87A5 /* HoldingsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingsViewController.swift; sourceTree = "<group>"; };
+		EE7785252E57B47800BC87A5 /* Constant.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		EE7785472E57B8A600BC87A5 /* HoldingsViewModelTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingsViewModelTests.swift; sourceTree = "<group>"; };
+		EE7785482E57B8A600BC87A5 /* HoldingServiceTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingServiceTests.swift; sourceTree = "<group>"; };
+		EE7785492E57B8A600BC87A5 /* APIServiceTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIServiceTests.swift; sourceTree = "<group>"; };
+		EE77854A2E57B8A600BC87A5 /* MockAPIService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockAPIService.swift; sourceTree = "<group>"; };
+		EE77854B2E57B8A600BC87A5 /* MockHoldingService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockHoldingService.swift; sourceTree = "<group>"; };
+		EE77854D2E57B8A600BC87A5 /* PortfolioSummaryTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PortfolioSummaryTests.swift; sourceTree = "<group>"; };
+		EE77854E2E57B8A600BC87A5 /* DatabaseManagerTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DatabaseManagerTests.swift; sourceTree = "<group>"; };
+		EEEBA39E2E57AB790012E87A /* AakashDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AakashDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEEBA3A12E57AB790012E87A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		EEEBA3A32E57AB790012E87A /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		EEEBA3AD2E57AB7A0012E87A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EEEBA3B02E57AB7A0012E87A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		EEEBA3B22E57AB7A0012E87A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EEEBA3B72E57AB7A0012E87A /* AakashDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AakashDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEEBA3C12E57AB7A0012E87A /* AakashDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AakashDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEEBA3C52E57AB7A0012E87A /* AakashDemoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AakashDemoUITests.swift; sourceTree = "<group>"; };
+		EEEBA3C72E57AB7A0012E87A /* AakashDemoUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AakashDemoUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EEEBA39B2E57AB790012E87A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEEBA3B42E57AB7A0012E87A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEEBA3BE2E57AB7A0012E87A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EE7785102E57B47800BC87A5 /* DataBaseManager */ = {
+			isa = PBXGroup;
+			children = (
+				B387B2382E57BE7300D82B3E /* AakashDemo.xcdatamodeld */,
+				EE77850F2E57B47800BC87A5 /* DatabaseManager.swift */,
+			);
+			path = DataBaseManager;
+			sourceTree = "<group>";
+		};
+		EE7785152E57B47800BC87A5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				EE7785132E57B47800BC87A5 /* HoldingsResponse.swift */,
+				EE7785142E57B47800BC87A5 /* PortfolioSummary.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EE7785172E57B47800BC87A5 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				EE7785162E57B47800BC87A5 /* NetworkManager.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		EE7785192E57B47800BC87A5 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EE7785182E57B47800BC87A5 /* HoldingsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		EE77851B2E57B47800BC87A5 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				EE77851A2E57B47800BC87A5 /* HoldingService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		EE77851D2E57B47800BC87A5 /* TableViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				EE77851C2E57B47800BC87A5 /* HoldingCell.swift */,
+			);
+			path = TableViewCells;
+			sourceTree = "<group>";
+		};
+		EE77851E2E57B47800BC87A5 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				EE77851D2E57B47800BC87A5 /* TableViewCells */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		EE7785212E57B47800BC87A5 /* CustomViews */ = {
+			isa = PBXGroup;
+			children = (
+				EE77851F2E57B47800BC87A5 /* PortfolioSummaryView.swift */,
+				EE7785202E57B47800BC87A5 /* SummaryItemView.swift */,
+			);
+			path = CustomViews;
+			sourceTree = "<group>";
+		};
+		EE7785232E57B47800BC87A5 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				EE7785222E57B47800BC87A5 /* HoldingsViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		EE7785242E57B47800BC87A5 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				EE77851E2E57B47800BC87A5 /* Cells */,
+				EE7785212E57B47800BC87A5 /* CustomViews */,
+				EE7785232E57B47800BC87A5 /* ViewControllers */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		EE7785262E57B47800BC87A5 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				EE7785252E57B47800BC87A5 /* Constant.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		EE77854C2E57B8A600BC87A5 /* MockClasses */ = {
+			isa = PBXGroup;
+			children = (
+				EE77854A2E57B8A600BC87A5 /* MockAPIService.swift */,
+				EE77854B2E57B8A600BC87A5 /* MockHoldingService.swift */,
+			);
+			path = MockClasses;
+			sourceTree = "<group>";
+		};
+		EEEBA3952E57AB790012E87A = {
+			isa = PBXGroup;
+			children = (
+				EEEBA3A02E57AB790012E87A /* AakashDemo */,
+				EEEBA3BA2E57AB7A0012E87A /* AakashDemoTests */,
+				EEEBA3C42E57AB7A0012E87A /* AakashDemoUITests */,
+				EEEBA39F2E57AB790012E87A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EEEBA39F2E57AB790012E87A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EEEBA39E2E57AB790012E87A /* AakashDemo.app */,
+				EEEBA3B72E57AB7A0012E87A /* AakashDemoTests.xctest */,
+				EEEBA3C12E57AB7A0012E87A /* AakashDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EEEBA3A02E57AB790012E87A /* AakashDemo */ = {
+			isa = PBXGroup;
+			children = (
+				EE7785102E57B47800BC87A5 /* DataBaseManager */,
+				EE7785152E57B47800BC87A5 /* Models */,
+				EE7785172E57B47800BC87A5 /* Network */,
+				EE77851B2E57B47800BC87A5 /* Service */,
+				EE7785262E57B47800BC87A5 /* Utils */,
+				EE7785242E57B47800BC87A5 /* View */,
+				EE7785192E57B47800BC87A5 /* ViewModels */,
+				EEEBA3A12E57AB790012E87A /* AppDelegate.swift */,
+				EEEBA3A32E57AB790012E87A /* SceneDelegate.swift */,
+				EEEBA3AD2E57AB7A0012E87A /* Assets.xcassets */,
+				EEEBA3AF2E57AB7A0012E87A /* LaunchScreen.storyboard */,
+				EEEBA3B22E57AB7A0012E87A /* Info.plist */,
+			);
+			path = AakashDemo;
+			sourceTree = "<group>";
+		};
+		EEEBA3BA2E57AB7A0012E87A /* AakashDemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				EE7785492E57B8A600BC87A5 /* APIServiceTests.swift */,
+				EE77854E2E57B8A600BC87A5 /* DatabaseManagerTests.swift */,
+				EE7785482E57B8A600BC87A5 /* HoldingServiceTests.swift */,
+				EE7785472E57B8A600BC87A5 /* HoldingsViewModelTests.swift */,
+				EE77854C2E57B8A600BC87A5 /* MockClasses */,
+				EE77854D2E57B8A600BC87A5 /* PortfolioSummaryTests.swift */,
+			);
+			path = AakashDemoTests;
+			sourceTree = "<group>";
+		};
+		EEEBA3C42E57AB7A0012E87A /* AakashDemoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				EEEBA3C52E57AB7A0012E87A /* AakashDemoUITests.swift */,
+				EEEBA3C72E57AB7A0012E87A /* AakashDemoUITestsLaunchTests.swift */,
+			);
+			path = AakashDemoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EEEBA39D2E57AB790012E87A /* AakashDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EEEBA3CB2E57AB7A0012E87A /* Build configuration list for PBXNativeTarget "AakashDemo" */;
+			buildPhases = (
+				EEEBA39A2E57AB790012E87A /* Sources */,
+				EEEBA39B2E57AB790012E87A /* Frameworks */,
+				EEEBA39C2E57AB790012E87A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AakashDemo;
+			productName = AakashDemo;
+			productReference = EEEBA39E2E57AB790012E87A /* AakashDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EEEBA3B62E57AB7A0012E87A /* AakashDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EEEBA3CE2E57AB7A0012E87A /* Build configuration list for PBXNativeTarget "AakashDemoTests" */;
+			buildPhases = (
+				EEEBA3B32E57AB7A0012E87A /* Sources */,
+				EEEBA3B42E57AB7A0012E87A /* Frameworks */,
+				EEEBA3B52E57AB7A0012E87A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EEEBA3B92E57AB7A0012E87A /* PBXTargetDependency */,
+			);
+			name = AakashDemoTests;
+			productName = AakashDemoTests;
+			productReference = EEEBA3B72E57AB7A0012E87A /* AakashDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EEEBA3C02E57AB7A0012E87A /* AakashDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EEEBA3D12E57AB7A0012E87A /* Build configuration list for PBXNativeTarget "AakashDemoUITests" */;
+			buildPhases = (
+				EEEBA3BD2E57AB7A0012E87A /* Sources */,
+				EEEBA3BE2E57AB7A0012E87A /* Frameworks */,
+				EEEBA3BF2E57AB7A0012E87A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EEEBA3C32E57AB7A0012E87A /* PBXTargetDependency */,
+			);
+			name = AakashDemoUITests;
+			productName = AakashDemoUITests;
+			productReference = EEEBA3C12E57AB7A0012E87A /* AakashDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EEEBA3962E57AB790012E87A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					EEEBA39D2E57AB790012E87A = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					EEEBA3B62E57AB7A0012E87A = {
+						CreatedOnToolsVersion = 15.4;
+						LastSwiftMigration = 1540;
+						TestTargetID = EEEBA39D2E57AB790012E87A;
+					};
+					EEEBA3C02E57AB7A0012E87A = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = EEEBA39D2E57AB790012E87A;
+					};
+				};
+			};
+			buildConfigurationList = EEEBA3992E57AB790012E87A /* Build configuration list for PBXProject "AakashDemo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EEEBA3952E57AB790012E87A;
+			productRefGroup = EEEBA39F2E57AB790012E87A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EEEBA39D2E57AB790012E87A /* AakashDemo */,
+				EEEBA3B62E57AB7A0012E87A /* AakashDemoTests */,
+				EEEBA3C02E57AB7A0012E87A /* AakashDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EEEBA39C2E57AB790012E87A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEEBA3AE2E57AB7A0012E87A /* Assets.xcassets in Resources */,
+				EEEBA3B12E57AB7A0012E87A /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEEBA3B52E57AB7A0012E87A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEEBA3BF2E57AB7A0012E87A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EEEBA39A2E57AB790012E87A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE77852E2E57B47800BC87A5 /* HoldingService.swift in Sources */,
+				B387B23A2E57BE7300D82B3E /* AakashDemo.xcdatamodeld in Sources */,
+				EE7785332E57B47800BC87A5 /* Constant.swift in Sources */,
+				EE7785322E57B47800BC87A5 /* HoldingsViewController.swift in Sources */,
+				EE77852D2E57B47800BC87A5 /* HoldingsViewModel.swift in Sources */,
+				EE7785312E57B47800BC87A5 /* SummaryItemView.swift in Sources */,
+				EEEBA3A22E57AB790012E87A /* AppDelegate.swift in Sources */,
+				EE7785302E57B47800BC87A5 /* PortfolioSummaryView.swift in Sources */,
+				EE77852F2E57B47800BC87A5 /* HoldingCell.swift in Sources */,
+				EE77852A2E57B47800BC87A5 /* HoldingsResponse.swift in Sources */,
+				EE7785292E57B47800BC87A5 /* DatabaseManager.swift in Sources */,
+				EE77852C2E57B47800BC87A5 /* NetworkManager.swift in Sources */,
+				EEEBA3A42E57AB790012E87A /* SceneDelegate.swift in Sources */,
+				EE77852B2E57B47800BC87A5 /* PortfolioSummary.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEEBA3B32E57AB7A0012E87A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE7785522E57B8A600BC87A5 /* MockAPIService.swift in Sources */,
+				EE7785542E57B8A600BC87A5 /* PortfolioSummaryTests.swift in Sources */,
+				EE7785512E57B8A600BC87A5 /* APIServiceTests.swift in Sources */,
+				EE77854F2E57B8A600BC87A5 /* HoldingsViewModelTests.swift in Sources */,
+				EE7785552E57B8A600BC87A5 /* DatabaseManagerTests.swift in Sources */,
+				EE7785502E57B8A600BC87A5 /* HoldingServiceTests.swift in Sources */,
+				EE7785532E57B8A600BC87A5 /* MockHoldingService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEEBA3BD2E57AB7A0012E87A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEEBA3C82E57AB7A0012E87A /* AakashDemoUITestsLaunchTests.swift in Sources */,
+				EEEBA3C62E57AB7A0012E87A /* AakashDemoUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EEEBA3B92E57AB7A0012E87A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EEEBA39D2E57AB790012E87A /* AakashDemo */;
+			targetProxy = EEEBA3B82E57AB7A0012E87A /* PBXContainerItemProxy */;
+		};
+		EEEBA3C32E57AB7A0012E87A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EEEBA39D2E57AB790012E87A /* AakashDemo */;
+			targetProxy = EEEBA3C22E57AB7A0012E87A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		EEEBA3AF2E57AB7A0012E87A /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EEEBA3B02E57AB7A0012E87A /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		EEEBA3C92E57AB7A0012E87A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EEEBA3CA2E57AB7A0012E87A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EEEBA3CC2E57AB7A0012E87A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AakashDemo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.AakashDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EEEBA3CD2E57AB7A0012E87A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AakashDemo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.AakashDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EEEBA3CF2E57AB7A0012E87A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.AakashDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AakashDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AakashDemo";
+			};
+			name = Debug;
+		};
+		EEEBA3D02E57AB7A0012E87A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.AakashDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AakashDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AakashDemo";
+			};
+			name = Release;
+		};
+		EEEBA3D22E57AB7A0012E87A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.AakashDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AakashDemo;
+			};
+			name = Debug;
+		};
+		EEEBA3D32E57AB7A0012E87A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.AakashDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AakashDemo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EEEBA3992E57AB790012E87A /* Build configuration list for PBXProject "AakashDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEEBA3C92E57AB7A0012E87A /* Debug */,
+				EEEBA3CA2E57AB7A0012E87A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EEEBA3CB2E57AB7A0012E87A /* Build configuration list for PBXNativeTarget "AakashDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEEBA3CC2E57AB7A0012E87A /* Debug */,
+				EEEBA3CD2E57AB7A0012E87A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EEEBA3CE2E57AB7A0012E87A /* Build configuration list for PBXNativeTarget "AakashDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEEBA3CF2E57AB7A0012E87A /* Debug */,
+				EEEBA3D02E57AB7A0012E87A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EEEBA3D12E57AB7A0012E87A /* Build configuration list for PBXNativeTarget "AakashDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEEBA3D22E57AB7A0012E87A /* Debug */,
+				EEEBA3D32E57AB7A0012E87A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		B387B2382E57BE7300D82B3E /* AakashDemo.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				B387B2392E57BE7300D82B3E /* AakashDemo.xcdatamodel */,
+			);
+			currentVersion = B387B2392E57BE7300D82B3E /* AakashDemo.xcdatamodel */;
+			path = AakashDemo.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = EEEBA3962E57AB790012E87A /* Project object */;
+}
